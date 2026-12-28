@@ -1,3 +1,7 @@
+[![Lawrence Public Schools — Enrollment Analysis — preview card](preview-card/card-lawrence-ps-poster.png)](preview-card/card-lawrence-ps.gif)
+
+![Lawrence Public Schools — Enrollment Analysis — animated preview card](preview-card/card-lawrence-ps.gif)
+
 # Lawrence Public Schools — Enrollment Analysis (2019–2024)
 
 15-minute stakeholder presentation analyzing district enrollment trends for
